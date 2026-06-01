@@ -1,0 +1,10 @@
+# ejecutables
+*.out
+*.exe
+bin/
+
+# compilados
+*.o
+
+# sistemas
+.DS_Store
